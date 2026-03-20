@@ -1,0 +1,36 @@
+---
+import Button from './Button.astro';
+---
+
+<section class="relative flex min-h-screen flex-col overflow-hidden">
+  <div class="pointer-events-none absolute inset-0 opacity-[0.03]" style="background-image: linear-gradient(var(--foreground) 1px, transparent 1px), linear-gradient(90deg, var(--foreground) 1px, transparent 1px); background-size: 60px 60px;"></div>
+  
+  <div class="flex w-full flex-1 items-center px-5 pt-24 pb-16 sm:px-12 md:pt-32 md:pb-24 lg:px-20">
+    <div class="mx-auto grid w-full max-w-7xl items-center gap-12 md:grid-cols-2 md:gap-16">
+      <div class="flex items-center justify-center">
+        <div class="relative">
+          <div class="absolute -inset-4 "></div>
+		  <img src="/logo.webp"	alt="logo" class=" w-auto" />
+        </div>
+      </div>
+
+      <div class="flex w-full min-w-0 flex-col">
+        <span class="inline-block w-fit rounded-full bg-primary/10 px-4 py-1 text-sm font-medium text-primary mb-4">
+          Software en Costa Rica
+        </span>
+        <h1 class="mb-6 text-4xl font-black tracking-tight sm:text-5xl md:mb-8 lg:text-6xl leading-[0.95]">
+          Tu software, <br/><span class="text-primary">tu ritmo</span>
+        </h1>
+        <p class="mb-8 max-w-lg text-lg leading-relaxed text-muted-foreground md:mb-10">
+          Construimos soluciones que realmente impulsan tu negocio. Software a medida, CRMs y IA para empresas en Costa Rica y LATAM.
+        </p>
+        <Button variant="primary" icon>
+          Copiar email
+        </Button>
+        <p class="mt-4 text-sm text-muted-foreground">
+          Sin compromiso. Respondemos en 24 horas.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
